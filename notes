@@ -1,0 +1,55 @@
+// # Software Development Life Cycle (SDLC)
+
+// ### 1. Planning
+// - In this phase, we plan the project.
+// - We decide how many developers are required and what types of technologies and tools we need to use.
+// - We also estimate the time, cost, and resources required for the project.
+
+// ### 2. Requirement Analysis
+// - In this phase, we gather and analyse the client's requirements.
+// - We add features to the application based on the client's requirements.
+// - For example:
+//   - Students should be able to register and store their personal information.
+//   - Students should be able to update their profile details.
+//   - Admin should be able to add, delete, and update student records.
+//   - Staff should be able to track student attendance.
+
+// ### 3. Designing
+// - In this phase, we decide how the application should look and how it should work.
+// - We design the user interface (UI), database structure, and application architecture.
+
+// ### 4. Development
+// - In this phase, developers convert the design into an actual working application.
+// - **Frontend technologies:**
+//   - TypeScript
+//   - React
+//   - CSS
+//   - Shadcn/UI
+// - **Backend technology:**
+//   - FastAPI
+// - **Database:**
+//   - MySQL
+//   - PostgreSQL
+//   - MongoDB
+
+// ### 5. Testing
+// - In this phase, we test whether the application is working correctly or not.
+// - We identify and fix bugs and errors.
+// - We also check the performance and security of the application.
+
+// ### 6. Deployment
+// - In this phase, we release the application to users so they can access and use it.
+// - We deploy the application to a server or cloud platform.
+
+// ### 7. Maintenance
+// - In this phase, we fix bugs and maintain the application.
+// - We add new features based on client requirements.
+// - We also optimise the application's performance.
+
+// ---
+
+// # History of JavaScript
+
+// - JavaScript was created by **Brendan Eich in 1995** while he was working at Netscape.
+// - At that time, Netscape Navigator was a popular web browser.
+// - Brendan Eich developed the first version of JavaScript in just 10 days.
